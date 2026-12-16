@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nyaya - Fundamental Rights and Awareness Portal for simple legal information, official resources and helplines in India.">
+  <title>Nyaya | Rights & Awareness Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topline"><span>भारत का संविधान • न्याय, समानता और गरिमा</span><span class="topline-right">AWARENESS • ACCESS • EMPOWERMENT</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Nyaya home">
+      <span class="brand-mark">न्याय</span>
+      <span><strong>NYAYA</strong><small>RIGHTS & AWARENESS HUB</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="active">Home</a>
+      <a href="#rights">Know Your Rights</a>
+      <a href="#legal-search">Legal Search</a>
+      <a href="#government">Government Portals</a>
+      <a href="#helplines">Helplines</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="header-emergency" href="tel:112"><span>Emergency help</span><b>112 ↗</b></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-pattern"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR RIGHTS. YOUR VOICE. YOUR INDIA.</div>
+        <h1>Know your rights.<br><em>Shape your future.</em></h1>
+        <p class="hero-copy">Understand your constitutional and legal rights through simple explanations, trusted government resources and essential support numbers — all in one place.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#rights">Explore your rights <span>→</span></a>
+          <a class="btn btn-outline" href="#legal-search">Search a legal topic</a>
+        </div>
+        <div class="hero-note"><span class="live-dot"></span> An easy starting point for legal awareness in India</div>
+      </div>
+      <div class="hero-side">
+        <div class="emblem-card">
+          <div class="emblem-ring"><span>⚖</span></div>
+          <div class="emblem-caption">JUSTICE FOR ALL</div>
+          <div class="emblem-rule"></div>
+          <p>“Justice, social, economic and political”</p>
+          <small>THE PREAMBLE • CONSTITUTION OF INDIA</small>
+        </div>
+        <div class="hero-stat"><strong>6</strong><span>Fundamental Rights<br>under Part III</span></div>
+      </div>
+      <div class="hero-bottom"><span>01 / 06</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="quick-strip" aria-label="Quick access">
+      <a href="#rights"><span class="quick-icon">⚖</span><span><b>Know your rights</b><small>Simple explanations</small></span><i>↗</i></a>
+      <a href="#legal-search"><span class="quick-icon">⌕</span><span><b>Legal information</b><small>Search common questions</small></span><i>↗</i></a>
+      <a href="#government"><span class="quick-icon">▤</span><span><b>Official portals</b><small>Trusted government links</small></span><i>↗</i></a>
+      <a href="#helplines"><span class="quick-icon">☎</span><span><b>Get help</b><small>Important helplines</small></span><i>↗</i></a>
+    </section>
+
+    <section class="section intro-section" id="about">
+      <div class="section-kicker">01 — ABOUT THE PORTAL</div>
+      <div class="intro-grid">
+        <div><h2>Legal awareness<br>should be <em>for everyone.</em></h2></div>
+        <div class="intro-text"><p>Nyaya is an educational awareness portal designed to make information about rights and public support easier to understand. It brings together basic explanations, searchable learning topics, official government websites and useful helpline numbers.</p><p class="muted">This portal provides general information, not legal advice. For a specific case, contact a qualified lawyer or the appropriate legal authority.</p></div>
+      </div>
+    </section>
+
+    <section class="section rights-section" id="rights">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 — KNOW YOUR RIGHTS</div><h2>Rights that protect <em>every one of us.</em></h2></div>
+        <p>Explore important rights in simple language. Select a topic to read a short explanation and understand where to seek help.</p>
+      </div>
+      <div class="category-tabs" role="tablist" aria-label="Rights categories">
+        <button class="tab active" data-category="all">All rights</button>
+        <button class="tab" data-category="fundamental">Fundamental rights</button>
+        <button class="tab" data-category="women">Women's rights</button>
+        <button class="tab" data-category="children">Children's rights</button>
+        <button class="tab" data-category="other">Other rights</button>
+      </div>
+      <div class="rights-grid" id="rightsGrid"></div>
+    </section>
+
+    <section class="search-section" id="legal-search">
+      <div class="search-decoration">⌕</div>
+      <div class="section-kicker light">03 — LEGAL INFORMATION SEARCH</div>
+      <div class="search-layout">
+        <div><h2>Have a question?<br><em>Start here.</em></h2><p>Search common legal topics and get a simple overview from this portal without leaving the page.</p><div class="search-hint">Try: equality · domestic violence · child labour · cybercrime</div></div>
+        <div class="search-panel">
+          <label for="legalSearchInput">What would you like to know?</label>
+          <div class="search-box"><span>⌕</span><input id="legalSearchInput" type="search" placeholder="Search a right, law or legal topic..." autocomplete="off"><button id="searchButton">Search</button></div>
+          <div class="popular-searches"><span>POPULAR:</span><button data-query="women">Women's safety</button><button data-query="child">Child protection</button><button data-query="cyber">Cybercrime</button></div>
+          <div id="searchResults" class="search-results" aria-live="polite"><div class="empty-search"><span>✦</span><p>Search a topic to see related information and useful official resources.</p></div></div>
+          <p class="search-disclaimer">Search results are from the portal's built-in educational information. This is not an AI legal service or a substitute for professional advice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section portals-section" id="government">
+      <div class="section-heading">
+        <div><div class="section-kicker">04 — VERIFIED STARTING POINTS</div><h2>Government portals.<br><em>One trusted directory.</em></h2></div>
+        <p>Learn what each official website is for, then open it directly. External links open in a new tab.</p>
+      </div>
+      <div class="portal-toolbar"><span id="portalCount">15 official resources</span><input id="portalFilter" type="search" placeholder="Filter portals..." aria-label="Filter government portals"></div>
+      <div class="portal-grid" id="portalGrid"></div>
+    </section>
+
+    <section class="helpline-section" id="helplines">
+      <div class="section-kicker light">05 — SUPPORT WHEN IT MATTERS</div>
+      <div class="helpline-heading"><div><h2>Help is closer<br>than you <em>think.</em></h2><p>Important support and emergency numbers in India. Tap “Call” on a phone to open the dialler.</p></div><a class="emergency-call" href="tel:112"><span>Emergency response</span><strong>112 ↗</strong><small>Police • Fire • Ambulance</small></a></div>
+      <div class="helpline-grid" id="helplineGrid"></div>
+      <p class="helpline-note">Numbers and service availability can vary by state and may change. In an immediate emergency, call 112. If a number does not connect, use the relevant official website or local authority.</p>
+    </section>
+
+    <section class="section awareness-section">
+      <div class="section-kicker">06 — TAKE THE NEXT STEP</div>
+      <div class="awareness-card">
+        <div class="awareness-symbol">§</div>
+        <div><h2>Awareness is the first step<br>towards <em>justice.</em></h2><p>Read, share reliable information and reach out to official support services when needed.</p></div>
+        <a class="btn btn-dark" href="#government">Explore resources <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">न्याय</span><span><strong>NYAYA</strong><small>RIGHTS & AWARENESS HUB</small></span></a>
+      <p>Making rights and public support easier to understand.</p>
+      <a href="tel:112" class="footer-emergency">Emergency? Call 112 ↗</a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Nyaya Rights & Awareness Hub. Educational project.</span><span><a href="#about">About</a><a href="#rights">Rights</a><a href="#helplines">Helplines</a></span></div>
+    <p class="footer-disclaimer">Information is for general awareness only. The portal is not an official government website and does not provide legal advice. Verify details with the linked government authority.</p>
+  </footer>
+
+  <dialog id="rightDialog" class="right-dialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close">×</button>
+    <div class="dialog-icon" id="dialogIcon">⚖</div><div class="section-kicker" id="dialogCategory">RIGHTS</div>
+    <h2 id="dialogTitle">Right title</h2><p id="dialogBody"></p>
+    <div class="dialog-law"><b>Remember</b><span id="dialogNote"></span></div>
+    <div class="dialog-links" id="dialogLinks"></div>
+    <button class="btn btn-dark" id="dialogDone">Close</button>
+  </dialog>
+</body>
+</html>
